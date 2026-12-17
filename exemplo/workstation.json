@@ -1,0 +1,11 @@
+{
+  "name": "Home desk",
+  "screenDistanceCm": 65,
+  "elbowAngleDeg": 95,
+  "feetSupported": true,
+  "lumbarSupport": false,
+  "kneeAngleDeg": 100,
+  "breaksPerHour": 2,
+  "mouseCloseToBody": true,
+  "screenGlare": false
+}
